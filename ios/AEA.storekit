@@ -1,0 +1,248 @@
+{
+  "identifier" : "98B65F34",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : false,
+      "internalID" : "1502549889",
+      "localizations" : [
+        {
+          "description" : "100 Emerald will be added to your account",
+          "displayName" : "100 Emerald",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "100 Zümrüt hesabınıza eklenecek",
+          "displayName" : "100 Zümrüt",
+          "locale" : "tr"
+        }
+      ],
+      "productID" : "aea.100",
+      "referenceName" : "100 Emerald - New",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : false,
+      "internalID" : "1502551656",
+      "localizations" : [
+        {
+          "description" : "1000 Emerald will be added to your account.",
+          "displayName" : "1000 Emerald",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "1000 Zümrüt hesabınıza eklenecek.",
+          "displayName" : "1000 Zümrüt",
+          "locale" : "tr"
+        }
+      ],
+      "productID" : "aea.1000",
+      "referenceName" : "1000 Emerald - New",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "5.99",
+      "familyShareable" : false,
+      "internalID" : "1502552316",
+      "localizations" : [
+        {
+          "description" : "10000 Zümrüt hesabınıza eklenecek.",
+          "displayName" : "10000 Zümrüt",
+          "locale" : "tr"
+        },
+        {
+          "description" : "10000 Emerald will be added to your account.",
+          "displayName" : "10000 Emerald",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "aea.10000",
+      "referenceName" : "10000 Emerald - New",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "3.99",
+      "familyShareable" : false,
+      "internalID" : "1470111056",
+      "localizations" : [
+        {
+          "description" : "300 Emerald will be added to your account",
+          "displayName" : "300 Emerald",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.aea.300emerald",
+      "referenceName" : "300 Emerald",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "4.99",
+      "familyShareable" : false,
+      "internalID" : "1470114335",
+      "localizations" : [
+        {
+          "description" : "500 Emerald will be added to your account",
+          "displayName" : "500 Emerald",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.aea.500emerald",
+      "referenceName" : "500 Emerald",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "1.99",
+      "familyShareable" : false,
+      "internalID" : "1502551274",
+      "localizations" : [
+        {
+          "description" : "500 Zümrüt hesabınıza eklenecek.",
+          "displayName" : "500 Zümrüt",
+          "locale" : "tr"
+        },
+        {
+          "description" : "500 Emerald will be added to your account.",
+          "displayName" : "500 Emerald",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "aea.500",
+      "referenceName" : "500 Emerald - New",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "3.99",
+      "familyShareable" : false,
+      "internalID" : "1502551740",
+      "localizations" : [
+        {
+          "description" : "5000 Emerald will be added to your account.",
+          "displayName" : "5000 Emerald",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "5000 Zümrüt hesabınıza eklenecek.",
+          "displayName" : "5000 Zümrüt",
+          "locale" : "tr"
+        }
+      ],
+      "productID" : "aea.5000",
+      "referenceName" : "5000 Emerald - New",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "10.99",
+      "familyShareable" : false,
+      "internalID" : "1598204389",
+      "localizations" : [
+        {
+          "description" : "50000 Zümrüt hesabınıza eklenecek.",
+          "displayName" : "50000 Zümrüt",
+          "locale" : "tr"
+        },
+        {
+          "description" : "50000 Emerald will be added to your account.",
+          "displayName" : "50000 Emerald",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "aea.50000",
+      "referenceName" : "50000 Emerald- New",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "1.99",
+      "familyShareable" : false,
+      "internalID" : "1578940716",
+      "localizations" : [
+        {
+          "description" : "AEA - Advanced Package",
+          "displayName" : "AEA - Advanced Package",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "AEA - Advanced Package",
+          "displayName" : "AEA - Gelişmiş Paket",
+          "locale" : "tr"
+        }
+      ],
+      "productID" : "aea.advanced.package",
+      "referenceName" : "AEA - Advanced Package",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : false,
+      "internalID" : "1578882907",
+      "localizations" : [
+        {
+          "description" : "AEA - Başlangıç Paketi",
+          "displayName" : "AEA - Başlangıç Paketi",
+          "locale" : "tr"
+        },
+        {
+          "description" : "AEA - Starter Package",
+          "displayName" : "AEA - Starter Package",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "aea.starter.package",
+      "referenceName" : "AEA - Starter Package",
+      "type" : "Consumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "1453329905",
+    "_developerTeamID" : "GTNB2J3Q8B",
+    "_lastSynchronizedDate" : 699888230.25381398
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "20965210",
+      "localizations" : [
+
+      ],
+      "name" : "AEA - Memberships",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "7.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "1629422366",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Provides effective in-game bonuses ",
+              "displayName" : "AEA - Premium Membership",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "Oyun içi önemli bonuslar sağlar",
+              "displayName" : "AEA - Premium Üyelik",
+              "locale" : "tr"
+            }
+          ],
+          "productID" : "aea.premium.membership",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "AEA - Premium Membership",
+          "subscriptionGroupID" : "20965210",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 2,
+    "minor" : 0
+  }
+}
